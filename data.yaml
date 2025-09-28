@@ -1,0 +1,21 @@
+path: .  # root directory
+
+train: train/images
+val: val/images
+
+nc: 1
+names: ['Mobile']
+
+# train: ../train/images
+# val: ../valid/images
+# test: ../test/images
+
+# nc: 1
+# names: ['Mobile']
+
+# roboflow:
+#   workspace: mintybank
+#   project: phone-detection-4vffq
+#   version: 2
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/mintybank/phone-detection-4vffq/dataset/2

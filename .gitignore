@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+train/
+val/
+
+# Output and logs
+runs/
+output*.mp4
+
+# Sample videos (if not needed in repo)
+sample*.mp4
+
+
+# Model weights
+*.pt
+
+# Config/metadata backups
+*.yaml~
+
+
+
